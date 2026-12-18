@@ -1,0 +1,28 @@
+body{
+  
+body {
+            background-color: hotpink;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            color: hotpink;
+            font-size: 40px;
+
+        }
+
+        p {
+            color: black;
+            font-size: 20px;
+        }
+
+        button {
+            background-color: darkslateblue;
+            color: deepskyblue;
+            padding: 10px 20px;
+            border: solid;
+            border-radius: 2cqmax;
+        }
+    </style>
+</head>
